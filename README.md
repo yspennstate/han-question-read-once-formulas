@@ -1,5 +1,7 @@
 # Read-once formulas and a question of Han on the Fourier entropy-influence conjecture
 
+Zenodo: [doi:10.5281/zenodo.24064348](https://doi.org/10.5281/zenodo.24064348) (all versions).
+
 Yitzchak Shmalo
 
 For a Boolean function f and a coordinate k let
